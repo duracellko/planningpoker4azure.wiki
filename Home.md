@@ -17,3 +17,7 @@ Please, see following sections on how to use and install the Planning Poker appl
 
 * [Azure deployment project](Azure_deployment_project)
 * [Using ServiceBus for communication between instances](Using_ServiceBus)
+
+## Screenshot
+
+![Planning Poker screenshot](images/Screenshot.png)
