@@ -1,6 +1,7 @@
 # How to play Planning Poker
 
 This guide assumes that you already know what planning poker is about and how to play with real cards. If you need any information about planning poker see the [wikipedia page](http://en.wikipedia.org/wiki/Planning_poker). To play planning poker using this application is very simple. For distributed team a conference call is required as this is not provided by the application.
+
 1. At first Scrum Master creates new team by entering Team name and Scrum master name.
 2. Then all team members join the team by entering the same Team name and unique member name.
 3. Optionally product owner can join the team by entering the same Team name, unique member name and checking Observer checkbox.
