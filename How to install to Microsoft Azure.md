@@ -53,6 +53,6 @@ When cloud service and service bus are created in Microsoft Azure, then deployme
 15. Make sure **Start deployment** is checked.
 16. Click OK and wait for uploading the package and creating the service.
 
-![Deploy Cloud Service](images/Azure-DeployCloudService.png]
+![Deploy Cloud Service](images/Azure-DeployCloudService.png)
 
 Now Planning Poker application is accessible at URL you specified, when creating the hosted service.
